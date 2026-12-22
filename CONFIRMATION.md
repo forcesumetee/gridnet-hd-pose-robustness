@@ -114,3 +114,19 @@ b6f4034c6bee8c9a0e507f8d1f362e639f54a4da27f528c62b9a5525f80cb858  gridnet/train/
 a59f56b2082521b098c034e8aefd4cade6e91d4de277794b74cdfbf18f39f98d  scripts/confirm_zones.py
 e16b6c63fea65a14a0d2549c17ab010c04089bc2d02735b7be98467b56a29df6  scripts/train_upernet.py
 ```
+
+## Log after the declaration
+
+Everything above is as declared on 22 December 2026 and is not changed. Times are Thailand time (UTC+7).
+
+- **22 to 23 December 2026, run.** The check on t1z8 passed and the nine test zones were predicted once, without a
+  failure and without a change of the code.
+- **23 December 2026, 03:00, upload.** All seven entries were sent. The leaderboard confirmed all seven requests but
+  listed only four. `Concat_rot1deg_draw0_confirmation`, `LateFusion_PoseAug_rot1deg_draw0_confirmation` and
+  `LateFusion_rot1deg_draw0_confirmation` were therefore sent again between 04:35 and 04:46.
+- **23 December 2026, 04:51, wrong files under one name.** The entry `Concat_rot1deg_draw0_confirmation` submitted at
+  04:35 (2026-12-22T21:35:23Z) contains the files of `Concat_PoseAug_rot1deg_draw0_confirmation`: the mIoU and the four
+  electrical classes of the two entries are identical, while the prediction files differ (2.77 against 3.25 million
+  points predicted as conductor). It was an error of the upload. That row is not used. The files written by the run
+  for `Concat_rot1deg_draw0_confirmation` are sent next, unchanged and without a new prediction. When this was
+  written, the scores of the other six entries had been read and the score of the correct files was not known.
